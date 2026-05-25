@@ -1,13 +1,4 @@
-# 🎊 BEM-VINDO AO DJANGO QUIZ APP! 🎊
-
-## 👋 Olá! Sua atividade foi concluída com sucesso!
-
-Você pediu para:
-1. ✅ **Rodar o projeto Django**
-2. ✅ **Validar funcionalidades principais** (Login, Logout, Cadastro, Admin, Navegação)
-3. ✅ **Criar testes automatizados com Pytest**
-
-**RESULTADO: 100% CONCLUÍDO!**
+# Django Quiz App\n\nSistema de quizzes em Django com autenticação e testes automatizados."
 
 ---
 
