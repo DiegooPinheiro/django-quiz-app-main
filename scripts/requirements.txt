@@ -1,2 +1,2 @@
-psycopg2==2.9.10
+psycopg2==2.9.12
 azure-identity==1.25.0
